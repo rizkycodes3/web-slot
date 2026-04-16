@@ -1,0 +1,127 @@
+:root {
+  --primary-color: #38bdf8;
+  --secondary-color: #1e293b;
+  --background-color: #0b1120;
+  --text-color: #f1f5f9;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 0.7fr repeat(2, 2fr);
+}
+header {
+  background-color: var(--primary-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  padding: 1.2rem;
+}
+header h3 {
+  font-size: clamp(1.2rem, 5vw, 1.8rem);
+}
+header div {
+  display: flex;
+  gap: 0.7rem;
+}
+header #amount {
+  width: clamp(150px, 30vw, 200px);
+  padding: 0.4rem;
+  border-radius: 5px;
+  border: none;
+}
+header #amount:focus {
+  outline: 2px solid var(--secondary-color);
+}
+header button {
+  width: clamp(70px, 20vw, 120px);
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  border: none;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  cursor: pointer;
+}
+button:active {
+  transform: scale(0.95);
+}
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+main div {
+  width: clamp(80px, 20vw, 130px);
+  height: clamp(80px, 20vw, 130px);
+  background-color: var(--secondary-color);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+}
+aside {
+  font-size: clamp(1rem, 5vw, 1.8rem);
+  padding: 1rem;
+}
+aside h3 {
+  margin-bottom: 0.8rem;
+  font-size: clamp(1rem, 4vw, 1.5rem);
+}
+aside #bet {
+  width: clamp(150px, 30vw, 200px);
+  padding: 0.4rem;
+  border-radius: 5px;
+  border: none;
+}
+aside button {
+  width: clamp(90px, 10vw, 150px);
+  margin-left: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  border: none;
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  cursor: pointer;
+}
+/* desktop */
+@media (min-width: 1024px) {
+  body {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 0.6fr 2fr;
+    grid-template-areas:
+      "header header header"
+      "main main aside"
+      "main main aside";
+  }
+  header {
+    grid-area: header;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+  }
+  header h3 {
+    font-size: 2rem;
+  }
+  main {
+    grid-area: main;
+  }
+  aside {
+    grid-area: aside;
+    padding: 2rem 0;
+  }
+  aside #bet {
+    width: 80%;
+    margin-bottom: 1rem;
+  }
+}
