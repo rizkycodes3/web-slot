@@ -17,6 +17,7 @@ body {
   display: grid;
   grid-template-columns: 1fr;
   grid-template-rows: 0.7fr repeat(2, 2fr);
+  overflow: hidden;
 }
 header {
   background-color: var(--primary-color);
@@ -61,8 +62,8 @@ main {
   gap: 1rem;
 }
 main div {
-  width: clamp(80px, 20vw, 130px);
-  height: clamp(80px, 20vw, 130px);
+  width: clamp(70px, 18vw, 130px);
+  height: clamp(70px, 18vw, 130px);
   background-color: var(--secondary-color);
   border-radius: 10px;
   display: flex;
@@ -85,7 +86,7 @@ aside #bet {
   border: none;
 }
 aside button {
-  width: clamp(90px, 10vw, 150px);
+  width: clamp(70px, 7vw, 150px);
   margin-left: 0.5rem;
   padding: 0.5rem 1rem;
   border-radius: 5px;
@@ -93,6 +94,11 @@ aside button {
   background-color: var(--primary-color);
   color: var(--text-color);
   cursor: pointer;
+}
+aside p,
+aside li {
+  margin: 1rem;
+  font-size: clamp(0.9rem, 4vw, 1.2rem);
 }
 /* desktop */
 @media (min-width: 1024px) {
