@@ -25,6 +25,6 @@ Sebuah aplikasi simulasi permainan slot berbasis web yang interaktif. Proyek ini
    - Klik Spin untuk memutar satu kali.
    - Klik Auto untuk memutar secara otomatis.
    - Anda menang jika keempat angka di reel menunjukkan nilai yang sama.
-     Aturan Kemenangan: > Semakin tinggi angka yang kembar, semakin besar pengali kemenangan Anda (Angka yang muncul akan dikuadratkan sebagai pengali taruhan).
+     > Aturan Kemenangan: Semakin tinggi angka yang kembar, semakin besar pengali kemenangan Anda (Angka yang muncul akan dikuadratkan sebagai pengali taruhan).
 
 > Catatan: Aplikasi ini murni bersifat hiburan dan simulasi. Tidak ada uang sungguhan yang digunakan dalam proyek ini.
